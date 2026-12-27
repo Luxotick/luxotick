@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 74" width="176" height="74" role="img" aria-label="Memory Stick PRO Duo">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <path d="M14 4 L176 4 L176 70 L20 70 L4 54 L4 14 Q4 4 14 4 Z" fill="#14171c" stroke="#38404d" stroke-width="1.4"/>
+  <line x1="14" y1="11" x2="176" y2="11" stroke="#2c333f" stroke-width="1"/>
+  <text x="18" y="30" class="sans" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#e5e7eb">MEMORY STICK</text>
+  <text x="18" y="44" class="sans" font-size="11.5" font-weight="800" font-style="italic" fill="#60a5fa">PRO Duo</text>
+  <text x="18" y="59" class="mono" font-size="8" letter-spacing="1.2" fill="#7c8798">MAGICGATE · 32MB</text>
+  <polygon points="154,37 162,33 162,41" fill="#f59e0b"/>
+</svg>

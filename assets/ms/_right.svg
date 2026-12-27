@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 74" width="42" height="74" role="img" aria-label="">
+  <path d="M0 4 L30 4 Q38 4 38 12 L38 62 Q38 70 30 70 L0 70 Z" fill="#14171c" stroke="#38404d" stroke-width="1.4"/>
+  <line x1="0" y1="5" x2="0" y2="69" stroke="#14171c" stroke-width="2"/>
+  <line x1="16" y1="16" x2="16" y2="58" stroke="#2e3644" stroke-width="2" stroke-linecap="round"/>
+  <line x1="23" y1="16" x2="23" y2="58" stroke="#2e3644" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="16" x2="30" y2="58" stroke="#2e3644" stroke-width="2" stroke-linecap="round"/>
+</svg>

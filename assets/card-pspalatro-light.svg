@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 132" width="404" height="132" role="img" aria-label="PSPalatro">
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="402.5" height="130.5" rx="4" fill="#f8f9fb" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="18" y="34" class="serif" font-size="20" font-weight="700" fill="#111827">PSPalatro</text>
+  <text x="18" y="58" class="sans" font-size="12.2" fill="#4b5563">Balatro rewritten in C for the PSP.</text>
+  <text x="18" y="76" class="sans" font-size="12.2" fill="#4b5563">80+ jokers, boss blinds, native saves.</text>
+  <text x="18" y="112" class="mono" font-size="11" fill="#6b7280">C · PSPSDK · ★ 87</text>
+  <g transform="translate(264, 14)">
+    
+          <rect x="0" y="0" width="124" height="104" rx="3" fill="#0c4a4e" stroke="#c4ccd8" stroke-width="1"/>
+          <g transform="translate(14, 18) rotate(-10 18 28)">
+            <rect width="38" height="54" rx="3" fill="#fafaf9" stroke="#1e293b" stroke-width="1"/>
+            <text x="6" y="15" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#dc2626">A</text>
+            <path d="M19 24 C19 20 13 20 13 25 C13 29 19 34 19 34 C19 34 25 29 25 25 C25 20 19 20 19 24 Z" fill="#dc2626"/>
+          </g>
+          <g transform="translate(46, 14) rotate(2 18 28)">
+            <rect width="38" height="54" rx="3" fill="#fafaf9" stroke="#1e293b" stroke-width="1"/>
+            <text x="6" y="15" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#111827">K</text>
+            <text x="19" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#111827">♠</text>
+          </g>
+          <g transform="translate(74, 24) rotate(11 18 28)">
+            <rect width="38" height="54" rx="3" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+            <rect x="4" y="4" width="30" height="46" rx="1.5" fill="none" stroke="#60a5fa" stroke-opacity="0.5" stroke-dasharray="2 2"/>
+            <text x="19" y="32" text-anchor="middle" font-family="monospace" font-size="9" fill="#93c5fd">x4</text>
+          </g>
+          <rect x="10" y="84" width="44" height="12" rx="2" fill="#2563eb"/>
+          <text x="32" y="93" text-anchor="middle" font-family="monospace" font-size="8" fill="#ffffff">PLAY</text>
+          <rect x="60" y="84" width="54" height="12" rx="2" fill="#ef4444"/>
+          <text x="87" y="93" text-anchor="middle" font-family="monospace" font-size="8" fill="#ffffff">DISCARD</text>
+        
+  </g>
+</svg>
